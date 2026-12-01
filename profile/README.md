@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://clashperk.com/invite"><b>Add to Discord</b></a> ·
+  <a href="https://invite.clashperk.com"><b>Add to Discord</b></a> ·
   <a href="https://clashperk.com">Website</a> ·
   <a href="https://app.clashperk.com">Dashboard</a> ·
   <a href="https://docs.clashperk.com">Guide</a> ·
   <a href="https://wiki.clashperk.com">Wiki</a> ·
   <a href="https://status.clashperk.com">Status</a> ·
-  <a href="https://discord.gg/ppuppun">Discord</a> ·
+  <a href="https://discord.clashperk.com">Discord</a> ·
   <a href="https://x.com/clashperk">X</a>
 </p>
 
@@ -38,7 +38,7 @@ War and CWL logs, legend tracking, reminders, rosters, clan stats, auto-roles an
 
 | Resource | What it is |
 | --- | --- |
-| [ClashPerk API](https://api.clashperk.com/docs) | OpenAPI reference for the ClashPerk API. Requests need a developer key. Ask in the [Discord server](https://discord.gg/ppuppun) |
+| [ClashPerk API](https://api.clashperk.com/docs) | OpenAPI reference for the ClashPerk API. Requests need a developer key. Ask in the [Discord server](https://discord.clashperk.com) |
 | [clashofclans.js](https://github.com/clashperk/clashofclans.js) | Typed JavaScript and TypeScript library for the official Clash of Clans API. On npm as [`clashofclans.js`](https://www.npmjs.com/package/clashofclans.js), docs at [clashofclans.js.org](https://clashofclans.js.org) |
 | [Game data](https://assets.clashperk.com/raw.min.json) | Every troop, spell, hero, equipment, pet, building and more, level by level, read from the game files. Also [`units.json`](https://assets.clashperk.com/units.json) (troops, spells, heroes, pets and equipment, with their abilities) and [`translations.json`](https://assets.clashperk.com/translations.json) |
 | [Game assets](https://assets.clashperk.com/troops/barbarian/icon.webp) | Icons and artwork from the game, served from `assets.clashperk.com`. Paths are in the game data's `slug` fields |
@@ -57,6 +57,6 @@ War and CWL logs, legend tracking, reminders, rosters, clan stats, auto-roles an
 
 ## Support
 
-Questions, bugs and ideas go to the [Discord server](https://discord.gg/ppuppun). To help keep ClashPerk running, see [clashperk.com/support](https://clashperk.com/support).
+Questions, bugs and ideas go to the [Discord server](https://discord.clashperk.com). To help keep ClashPerk running, see [clashperk.com/support](https://clashperk.com/support).
 
 <sub>This material is unofficial and is not endorsed by Supercell. For more information see Supercell's <a href="https://supercell.com/en/fan-content-policy/">Fan Content Policy</a>.</sub>
