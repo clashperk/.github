@@ -32,7 +32,7 @@ War and CWL logs, legend tracking, reminders, rosters, clan stats, auto-roles an
 | [app.clashperk.com](https://app.clashperk.com) | The dashboard for your server's logs, reminders, rosters and roles |
 | [docs.clashperk.com](https://docs.clashperk.com) | Setup guide, every command, FAQ |
 | [wiki.clashperk.com](https://wiki.clashperk.com) | Stats, costs and upgrade times for every troop, spell, hero and building, straight from the game files |
-| [status.clashperk.com](https://status.clashperk.com) | Live status of ClashPerk's services. The Clash of Clans API has its own page at [coc-status.clashperk.com](https://coc-status.clashperk.com) |
+| [status.clashperk.com](https://status.clashperk.com) | Live status of ClashPerk's services and the Clash of Clans API |
 
 ## For developers
 
@@ -43,7 +43,7 @@ War and CWL logs, legend tracking, reminders, rosters, clan stats, auto-roles an
 | [Game data](https://assets.clashperk.com/raw.min.json) | Every troop, spell, hero, equipment, pet, building and more, level by level, read from the game files. Also [`units.json`](https://assets.clashperk.com/units.json) (troops, spells, heroes, pets and equipment, with their abilities) and [`translations.json`](https://assets.clashperk.com/translations.json) |
 | [Game assets](https://assets.clashperk.com/troops/barbarian/icon.webp) | Icons and artwork from the game, served from `assets.clashperk.com`. Paths are in the game data's `slug` fields |
 | Wiki data | Each wiki page's data as JSON: `https://wiki.clashperk.com/data/<category>/<slug>.json`, for example [Barbarian](https://wiki.clashperk.com/data/troops/barbarian.json) |
-| [Status API](https://status.clashperk.com/api/summary) | Current health of ClashPerk's services as JSON, open to any site. [`coc-status.clashperk.com/api/summary`](https://coc-status.clashperk.com/api/summary) does the same for the Clash of Clans API |
+| [Status API](https://status.clashperk.com/api/summary) | Current health of ClashPerk's services and the Clash of Clans API as JSON, open to any site |
 | `llms.txt` | Plain-text indexes for AI tools: [clashperk.com](https://clashperk.com/llms.txt), [docs](https://docs.clashperk.com/llms.txt), [wiki](https://wiki.clashperk.com/llms.txt) |
 
 ## Open source
